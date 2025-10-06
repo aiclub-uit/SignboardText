@@ -124,3 +124,21 @@ python recognition/eval_rec.py --gt_file rec_gts/coco.txt --pred_file rec_result
     + STARNet `PaddleOCR`;
     + VietOCR `src/vietocr`; 
     + etc...
+
+
+## Citation
+
+If you find this project useful in your research, please consider cite:
+
+```BibTeX
+@ARTICLE{10510446,
+  author={do, Tien and Tran, Thuyen and Nguyen, Thua and Le, Duy-Dinh and Ngo, Thanh Duc},
+  journal={IEEE Access}, 
+  title={SignboardText: Text Detection and Recognition in In-the-Wild Signboard Images}, 
+  year={2024},
+  volume={12},
+  number={},
+  pages={62942-62957},
+  keywords={Image analysis;Text detection;Text recognition;Data models;Signboard images;scene text detection;scene text recognition},
+  doi={10.1109/ACCESS.2024.3395374}}
+```
